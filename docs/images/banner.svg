@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="460" viewBox="0 0 1280 460" role="img" aria-label="nova_oauth banner">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0a1024"/>
+      <stop offset="55%" stop-color="#141a3a"/>
+      <stop offset="100%" stop-color="#2a1b4d"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#5b8cff" stop-opacity="0.55"/>
+      <stop offset="55%" stop-color="#7c4dff" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#7c4dff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="shield" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7dd3fc"/>
+      <stop offset="100%" stop-color="#6366f1"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#67e8f9"/>
+      <stop offset="100%" stop-color="#a78bfa"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#4f6bff" stroke-opacity="0.10" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1280" height="460" fill="url(#bg)"/>
+  <rect width="1280" height="460" fill="url(#grid)"/>
+  <circle cx="300" cy="230" r="220" fill="url(#glow)"/>
+
+  <g fill="none" stroke="url(#ring)" stroke-width="2" opacity="0.65">
+    <ellipse cx="300" cy="230" rx="170" ry="72" transform="rotate(-28 300 230)"/>
+    <ellipse cx="300" cy="230" rx="170" ry="72" transform="rotate(38 300 230)"/>
+    <circle cx="300" cy="230" r="118" stroke-opacity="0.35"/>
+  </g>
+  <g fill="#7dd3fc">
+    <circle cx="452" cy="152" r="5"/>
+    <circle cx="160" cy="300" r="4" opacity="0.8"/>
+    <circle cx="356" cy="338" r="3" opacity="0.6"/>
+  </g>
+
+  <path d="M300 132 L378 164 L378 246 Q378 322 300 356 Q222 322 222 246 L222 164 Z"
+        fill="url(#shield)" fill-opacity="0.18" stroke="url(#shield)" stroke-width="3"/>
+  <circle cx="300" cy="236" r="30" fill="none" stroke="#bae6fd" stroke-width="5"/>
+  <path d="M300 252 v30" stroke="#bae6fd" stroke-width="12" stroke-linecap="round"/>
+  <rect x="290" y="278" width="20" height="34" rx="8" fill="#e0f2fe"/>
+
+  <text x="520" y="196" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="74" font-weight="700" fill="#f8fafc">nova_oauth</text>
+  <text x="524" y="244" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="28" fill="#a5b4fc">OAuth 2.0 &amp; OpenID Connect for Nova (Mojo)</text>
+
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" fill="#c7d2fe">
+    <rect x="522" y="276" width="104" height="34" rx="17" fill="#5b8cff" fill-opacity="0.18" stroke="#5b8cff" stroke-opacity="0.5"/>
+    <text x="574" y="298" text-anchor="middle">Mojo 1.2</text>
+    <rect x="638" y="276" width="110" height="34" rx="17" fill="#5b8cff" fill-opacity="0.18" stroke="#5b8cff" stroke-opacity="0.5"/>
+    <text x="693" y="298" text-anchor="middle">Nova 5.0.2</text>
+    <rect x="760" y="276" width="96" height="34" rx="17" fill="#5b8cff" fill-opacity="0.18" stroke="#5b8cff" stroke-opacity="0.5"/>
+    <text x="808" y="298" text-anchor="middle">PKCE S256</text>
+    <rect x="868" y="276" width="150" height="34" rx="17" fill="#5b8cff" fill-opacity="0.18" stroke="#5b8cff" stroke-opacity="0.5"/>
+    <text x="943" y="298" text-anchor="middle">Refresh rotation</text>
+  </g>
+
+  <text x="524" y="356" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" fill="#94a3b8">authorization code · client credentials · introspection · revocation · OIDC discovery</text>
+</svg>

@@ -1,0 +1,9 @@
+output/
+.pixi/
+*.mojoc
+oauth_demo
+oauth.db
+*.db*
+*.log
+__pycache__/
+.codebuddy/
