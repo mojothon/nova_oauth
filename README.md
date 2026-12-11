@@ -1,6 +1,6 @@
 <div align="center">
 
-![nova_oauth banner](docs/images/banner.svg)
+![nova_oauth banner](docs/images/banner.png)
 
 </div>
 

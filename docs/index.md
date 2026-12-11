@@ -1,6 +1,6 @@
 # Nova OAuth
 
-![nova_oauth banner](images/banner.svg)
+![nova_oauth banner](images/banner.png)
 
 An OAuth 2.0 / OpenID Connect authorization server for [Nova](https://github.com/mojothon/nova),
 shipped as an independent package on the `mojo-force` channel.
